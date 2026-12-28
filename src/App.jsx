@@ -6,7 +6,6 @@ const pageMarkup = String.raw`
     <nav class="nav container">
       <div class="brand-group">
         <a class="brand" href="#home">PR<span>.</span></a>
-        <a class="nav-avatar" href="#home" aria-label="Go to home"><img src="/images/my01.JPG" alt="Prabasha profile photo" id="navAvatar"><span>PR</span></a>
       </div>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
@@ -59,39 +58,21 @@ const pageMarkup = String.raw`
         <p class="hero-description">I build clean, user-friendly digital experiences and enjoy turning ideas into practical applications. Currently growing my skills in web development, software engineering, and modern technologies.</p>
 
         <div class="hero-actions">
-          <a class="button primary magnetic" href="#projects">Explore My Work <span>↗</span></a>
-          <a class="button secondary magnetic" href="#contact">Get In Touch</a>
+          <a class="button primary magnetic" href="#projects">Explore My Work<span></span></a>
         </div>
-
-<div class="social-links">
-  <a class="social-icon" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer" aria-label="GitHub">
-    <i class="fa-brands fa-github"></i>
-    <span>GitHub</span>
-    <b>↗</b>
-  </a>
-
-  <a class="social-icon" href="mailto:prabasha0118@gmail.com" aria-label="Gmail">
-    <i class="fa-solid fa-envelope"></i>
-    <span>Gmail</span>
-    <b>↗</b>
-  </a>
-
-  <a class="social-icon" href="https://www.linkedin.com/in/prabasha-rathnayake/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-    <i class="fa-brands fa-linkedin"></i>
-    <span>LinkedIn</span>
-    <b>↗</b>
-  </a>
-</div>
-      </div>
+</div> 
 
       <div class="hero-art" aria-label="Developer illustration">
         <div class="orbit orbit-one"></div>
         <div class="orbit orbit-two"></div>
 
+
+        
+
         <div class="profile-photo-card">
           <div class="profile-photo-frame" id="profilePhotoFrame">
-            <img src="/images/my01.JPG" alt="My Photo" id="profilePhoto" />
-            <span class="photo-placeholder">YOUR<br>PHOTO</span>
+            <img src="/images/ " alt="My Photo" id="profilePhoto" />
+            <span class="photo-placeholder"></span>
           </div>
           <div class="photo-card-caption"><span class="photo-status"></span> THE DEVELOPER <b>PR.</b></div>
         </div>
@@ -116,60 +97,102 @@ const pageMarkup = String.raw`
       <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
     </section>
 
-    <section class="section container reveal" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">ABOUT ME</p>
-        <h2>Curious mind.<br><span>Builder's mindset.</span></h2>
-      </div>
 
-      <div class="about-content">
-        <p class="about-lead">I'm an aspiring developer focused on becoming a well-rounded Full Stack Developer.</p>
-        <p>I enjoy learning how applications work from the user interface to the backend and database. Through personal and academic projects, I'm building practical experience with programming, problem-solving, and creating useful software.</p>
+<section class="section container reveal" id="about">
+  <div class="section-heading">
+    <p class="eyebrow">ABOUT ME</p>
+    <h2>Curious mind.<br><span>Builder's mindset.</span></h2>
 
-        <div class="stats">
-          <div><strong>01</strong><span>Always learning</span></div>
-          <div><strong>∞</strong><span>Ideas to build</span></div>
-          <div><strong>100%</strong><span>Curiosity</span></div>
+   <div class="about-photo-card">
+  <div class="profile-photo-frame">
+    <img
+      src="/images/my01.JPG"
+      alt="Prabasha Rathnayake"
+    />
+  </div>
+  
+
+  <div class="photo-card-caption">
+    <span class="photo-status"></span>
+    THE DEVELOPER <b>PR.</b>
+  </div>
+</div>
+  </div>
+
+  <div class="about-content">
+    <p class="about-lead">I'm an aspiring developer focused on becoming a well-rounded Full Stack Developer.</p>
+    <p>I enjoy learning how applications work from the user interface to the backend and database. Through personal and academic projects, I'm building practical experience with programming, problem-solving, and creating useful software.</p>
+
+        <div class="hero-actions">
+          <a class="button secondary magnetic" href="#contact">Contact Me</a>
         </div>
-      </div>
-    </section>
 
-    <section class="section container reveal" id="skills">
-      <div class="section-heading">
-        <p class="eyebrow">MY TOOLKIT</p>
-        <h2>Technologies I'm<br><span>working with.</span></h2>
-      </div>
+  </div>
+</section>
 
-      <div class="skills-grid">
-        <article class="skill-card reveal-item">
-          <span class="skill-icon">⌘</span>
-          <h3>Frontend</h3>
-          <p>HTML · CSS · JavaScript · React</p>
-          <small>Building responsive interfaces</small>
-        </article>
 
-        <article class="skill-card reveal-item">
-          <span class="skill-icon">⚙</span>
-          <h3>Backend</h3>
-          <p>Node.js · Express · Java</p>
-          <small>Learning application logic & APIs</small>
-        </article>
+  
+<section class="section container reveal" id="skills">
+  <div class="section-heading">
+    <p class="eyebrow">MY TOOLKIT</p>
+    <h2>Technologies I'm<br><span>working with.</span></h2>
 
-        <article class="skill-card reveal-item">
-          <span class="skill-icon">▤</span>
-          <h3>Database</h3>
-          <p>MongoDB · SQLite · SQL</p>
-          <small>Working with structured data</small>
-        </article>
+    <div class="toolkit-descriptions">
+  <p>Building responsive interfaces</p>
+  <p>Learning application logic &amp; APIs</p>
+  <p>Working with structured data</p>
+  <p>Version control &amp; development</p>
+</div>
 
-        <article class="skill-card reveal-item">
-          <span class="skill-icon">◇</span>
-          <h3>Tools</h3>
-          <p>Git · GitHub · VS Code</p>
-          <small>Version control & development</small>
-        </article>
-      </div>
-    </section>
+    </div>
+  </div>
+
+  
+<div class="skills-grid">
+  <article class="skill-card reveal-item">
+    <span class="skill-icon">⌘</span>
+    <h3>Frontend</h3>
+    <div class="technology-icons">
+      <i class="fa-brands fa-html5"></i>
+      <i class="fa-brands fa-css3-alt"></i>
+      <i class="fa-brands fa-js"></i>
+      <i class="fa-brands fa-react"></i>
+    </div>
+  </article>
+
+  <article class="skill-card reveal-item">
+    <span class="skill-icon">⚙</span>
+    <h3>Backend</h3>
+    <div class="technology-icons">
+      <i class="fa-brands fa-node-js"></i>
+      <i class="fa-solid fa-server"></i>
+      <i class="fa-brands fa-java"></i>
+    </div>
+  </article>
+
+  <article class="skill-card reveal-item">
+    <span class="skill-icon">▤</span>
+    <h3>Database</h3>
+    <div class="technology-icons">
+      <i class="fa-solid fa-database"></i>
+      <i class="fa-solid fa-table"></i>
+      <i class="fa-solid fa-layer-group"></i>
+    </div>
+  </article>
+
+  <article class="skill-card reveal-item">
+    <span class="skill-icon">◇</span>
+    <h3>Tools</h3>
+    <div class="technology-icons">
+      <i class="fa-brands fa-git-alt"></i>
+      <i class="fa-brands fa-github"></i>
+      <i class="fa-solid fa-code"></i>
+    </div>
+  </article>
+</div>
+
+</section>
+
 
     <section class="section container reveal" id="projects">
       <div class="section-heading project-heading">
@@ -239,11 +262,36 @@ const pageMarkup = String.raw`
         <p class="eyebrow">04 / LET'S CONNECT</p>
         <h2>Have an idea?<br><span>Let's build it.</span></h2>
         <p>I'm always interested in learning, collaborating, and connecting with people in tech.</p>
-        <a class="button primary magnetic" href="mailto:prabasha0118@gmail.com">Send Me an Email ↗</a>
+        <a class="button primary magnetic" href="mailto:prabasha0118@gmail.com">Send Me an Email </a>
+
+
+
+
+        <div class="social-links">
+  <a class="social-icon" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">
+    <i class="fa-brands fa-github"></i>
+    <span>GitHub</span>
+  </a>
+
+  <a class="social-icon" href="mailto:prabasha0118@gmail.com">
+    <i class="fa-solid fa-envelope"></i>
+    <span>Gmail</span>
+  </a>
+
+  <a class="social-icon" href="https://www.linkedin.com/in/prabasha-rathnayake/" target="_blank" rel="noreferrer">
+    <i class="fa-brands fa-linkedin"></i>
+    <span>LinkedIn</span>
+  </a>
+</div>
+
+
+
+
+
+
+
 
         <div class="contact-details">
-          <span>Sri Lanka</span>
-          <a href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">github.com/Prabasha-R ↗</a>
           <span>© <span id="year">2026</span> Prabasha Rathnayake</span>
         </div>
       </div>

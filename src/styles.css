@@ -180,6 +180,8 @@ body:before {
 
 .nav-links a {
   position: relative;
+   font-size: 15px;
+  font-weight: 700;
 }
 
 .nav-links a:not(.nav-contact):after {
@@ -372,8 +374,18 @@ body:before {
 }
 
 .secondary {
-  border: 1px solid #3a3e47;
-  color: white;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  color: #090a0d;
+  font-weight: 700;
+  box-shadow: 0 0 15px rgba(200, 255, 95, 0.12);
+}
+
+.secondary:hover {
+  background: transparent;
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: 0 0 20px rgba(200, 255, 95, 0.2);
 }
 
 /* ========================================
@@ -770,18 +782,25 @@ body:before {
 .scroll-cue {
   position: absolute;
   bottom: 8px;
-  left: 0;
+  left: 50%;
+  transform: translateX(-50%);
   color: #747b87;
   text-decoration: none;
-  font-size: 9px;
+  font-size: 32px !important;
+  font-weight: 900 !important;
   letter-spacing: 2px;
   z-index: 2;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .scroll-cue span {
   color: var(--accent);
   margin-left: 12px;
-  font-size: 15px;
+  font-size: 32px !important;
+  font-weight: 900 !important;
+  display: inline-block;
+  margin-left: 8px;
 }
 
 /* ========================================
@@ -1764,3 +1783,116 @@ html.a11y-readable-font button {
 /* ========================================
    ACCESSIBILITY CSS TEMPORARILY DISABLED
 ======================================== */
+
+.about-photo-card {
+  width: 300px;
+  margin: 30px 0 0;
+  position: relative;
+}
+
+.about-photo-card .profile-photo-frame {
+  width: 280px;
+  height: 320px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 18px;
+  position: relative;
+
+  border: 2px solid #c8ff5f;
+  box-shadow:
+    0 0 10px rgba(200, 255, 95, 0.5),
+    0 0 25px rgba(200, 255, 95, 0.3),
+    inset 0 0 10px rgba(200, 255, 95, 0.15);
+}
+
+.about-photo-card .profile-photo-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    transparent 35%,
+    rgba(200,255,95,.18)
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.about-photo-card .profile-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.about-photo-card .photo-card-caption {
+  margin-top: 12px;
+}
+
+
+.toolkit-descriptions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
+
+.toolkit-descriptions p {
+  font-size: 15px;
+  color: var(--muted);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.technology-icons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.technology-icons i {
+  font-size: 24px;
+  color: var(--accent);
+  transition: .25s;
+}
+
+.technology-icons i:hover {
+  transform: translateY(-4px);
+}
+.contact-inner .social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 25px auto;
+}
+.contact-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.contact-details span {
+  width: 100%;
+  text-align: center;
+}
+/* Profile Photo Floating Animation */
+
+.about-photo-card {
+  animation: profileFloat 4s ease-in-out infinite;
+}
+
+@keyframes profileFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
