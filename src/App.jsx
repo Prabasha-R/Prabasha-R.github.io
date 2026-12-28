@@ -63,11 +63,25 @@ const pageMarkup = String.raw`
           <a class="button secondary magnetic" href="#contact">Get In Touch</a>
         </div>
 
-        <div class="social-links">
-          <a class="social-icon" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i><span>GitHub</span><b>↗</b></a>
-          <a class="social-icon" href="mailto:prabasha0118@gmail.com" aria-label="Gmail"><i class="fa-solid fa-envelope"></i><span>Gmail</span><b>↗</b></a>
-          <a class="social-icon" href="https://www.linkedin.com/in/prabasha-rathnayake/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i><span>LinkedIn</span><b>↗</b></a>
-        </div>
+<div class="social-links">
+  <a class="social-icon" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer" aria-label="GitHub">
+    <i class="fa-brands fa-github"></i>
+    <span>GitHub</span>
+    <b>↗</b>
+  </a>
+
+  <a class="social-icon" href="mailto:prabasha0118@gmail.com" aria-label="Gmail">
+    <i class="fa-solid fa-envelope"></i>
+    <span>Gmail</span>
+    <b>↗</b>
+  </a>
+
+  <a class="social-icon" href="https://www.linkedin.com/in/prabasha-rathnayake/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+    <i class="fa-brands fa-linkedin"></i>
+    <span>LinkedIn</span>
+    <b>↗</b>
+  </a>
+</div>
       </div>
 
       <div class="hero-art" aria-label="Developer illustration">
