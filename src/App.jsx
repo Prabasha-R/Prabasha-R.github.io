@@ -1,4 +1,3 @@
-
 import { useEffect } from 'react'
 
 const pageMarkup = String.raw`
@@ -7,7 +6,7 @@ const pageMarkup = String.raw`
     <nav class="nav container">
       <div class="brand-group">
         <a class="brand" href="#home">PR<span>.</span></a>
-        <a class="nav-avatar" href="#home" aria-label="Go to home"><img src="/images/my01.JPG"Prabasha profile photo" id="navAvatar"><span>PR</span></a>
+        <a class="nav-avatar" href="#home" aria-label="Go to home"><img src="/images/my01.JPG" alt="Prabasha profile photo" id="navAvatar"><span>PR</span></a>
       </div>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
@@ -29,7 +28,6 @@ const pageMarkup = String.raw`
       </div>
     </nav>
   </header>
-
 
   <main>
     <section class="hero container" id="home">
@@ -68,7 +66,7 @@ const pageMarkup = String.raw`
         <div class="social-links">
           <a class="social-icon" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i><span>GitHub</span><b>↗</b></a>
           <a class="social-icon" href="mailto:prabasha0118@gmail.com" aria-label="Gmail"><i class="fa-solid fa-envelope"></i><span>Gmail</span><b>↗</b></a>
-          <a class="social-icon" href="https://www.linkedin.com/in/prabasha-rathnayake?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i><span>LinkedIn</span><b>↗</b></a>
+          <a class="social-icon" href="https://www.linkedin.com/in/prabasha-rathnayake/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i><span>LinkedIn</span><b>↗</b></a>
         </div>
       </div>
 
@@ -78,7 +76,7 @@ const pageMarkup = String.raw`
 
         <div class="profile-photo-card">
           <div class="profile-photo-frame" id="profilePhotoFrame">
-            <img src="/images/my01.JPG"My Photo" />
+            <img src="/images/my01.JPG" alt="My Photo" id="profilePhoto" />
             <span class="photo-placeholder">YOUR<br>PHOTO</span>
           </div>
           <div class="photo-card-caption"><span class="photo-status"></span> THE DEVELOPER <b>PR.</b></div>
@@ -184,8 +182,6 @@ const pageMarkup = String.raw`
           <a class="project-link" href="https://github.com/Prabasha-R/University-Management-System" target="_blank" rel="noreferrer">View on GitHub ↗</a>
         </article>
 
-
-
         <article class="project-card reveal-item">
           <div class="project-number">PROJECT / 02</div>
           <div class="project-visual visual-blue">
@@ -201,15 +197,10 @@ const pageMarkup = String.raw`
             </div>
             <span class="project-arrow">↗</span>
           </div>
-          
 
           <div class="tags"><span>Java</span><span>Database</span></div>
           <a class="project-link" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">View GitHub Profile ↗</a>
-
-
-          
         </article>
-
 
         <article class="project-card reveal-item">
           <div class="project-number">PROJECT / 03</div>
@@ -226,39 +217,8 @@ const pageMarkup = String.raw`
           <div class="tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
           <a class="project-link" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">View GitHub Profile ↗</a>
         </article>
-
-
-
-
-
-
-        
-        <!-- <article class="project-card reveal-item">
-          <div class="project-number">PROJECT / 03</div>
-          <div class="project-visual visual-light"><span>SHOP</span><b>EVERYTHING.</b><i>＋</i></div>
-
-          <div class="project-info">
-            <div>
-              <h3>MERN Shopping Website</h3>
-              <p>An all-in-one online shopping store concept with a premium black-and-white design.</p>
-            </div>
-            <span class="project-arrow">↗</span>
-          </div>
-
-          <div class="tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
-          <a class="project-link" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">View GitHub Profile ↗</a>
-        </article> -->
-
-
-
       </div>
     </section>
-
-
-  
-    
-
-
 
     <section class="contact-section reveal" id="contact">
       <div class="container contact-inner">
@@ -278,37 +238,6 @@ const pageMarkup = String.raw`
 
   <!--
   ACCESSIBILITY WIDGET TEMPORARILY DISABLED
-
-  <div class="accessibility-widget">
-    <button
-      class="accessibility-toggle"
-      id="accessibilityToggle"
-      type="button"
-      aria-label="Open accessibility settings"
-      aria-expanded="false"
-      title="Accessibility Settings"
-    >
-      ♿
-    </button>
-
-    <div class="accessibility-panel" id="accessibilityPanel">
-      <h3>Accessibility</h3>
-      <p>Customize your viewing experience.</p>
-
-      <div class="accessibility-options">
-        <button type="button" data-a11y="large-text">A+ Increase Text Size</button>
-        <button type="button" data-a11y="normal-text">A− Normal Text Size</button>
-        <button type="button" data-a11y="high-contrast">◐ High Contrast</button>
-        <button type="button" data-a11y="grayscale">◑ Grayscale</button>
-        <button type="button" data-a11y="highlight-links">🔗 Highlight Links</button>
-        <button type="button" data-a11y="readable-font">Aa Readable Font</button>
-      </div>
-
-      <button class="accessibility-reset" id="accessibilityReset" type="button">
-        Reset Settings
-      </button>
-    </div>
-  </div>
   -->
 
   <script src="script.js"></script>
@@ -350,133 +279,10 @@ export default function App() {
     }
 
     themeToggle?.addEventListener('click', toggleTheme)
-
-    /*
+        /*
     ==========================================
        ACCESSIBILITY WIDGET - TEMPORARILY OFF
     ==========================================
-
-    // ACCESSIBILITY WIDGET
-    const accessibilityToggle =
-      document.getElementById('accessibilityToggle')
-
-    const accessibilityPanel =
-      document.getElementById('accessibilityPanel')
-
-    const accessibilityReset =
-      document.getElementById('accessibilityReset')
-
-    const toggleAccessibility = () => {
-      const isOpen = accessibilityPanel?.classList.toggle('open')
-
-      accessibilityToggle?.setAttribute(
-        'aria-expanded',
-        String(Boolean(isOpen))
-      )
-    }
-
-    accessibilityToggle?.addEventListener(
-      'click',
-      toggleAccessibility
-    )
-
-    // ACCESSIBILITY OPTIONS
-    const accessibilityClasses = [
-      'a11y-large-text',
-      'a11y-larger-text',
-      'a11y-high-contrast',
-      'a11y-grayscale',
-      'a11y-highlight-links',
-      'a11y-readable-font'
-    ]
-
-    const resetAccessibility = () => {
-      document.documentElement.classList.remove(
-        ...accessibilityClasses
-      )
-
-      document.querySelectorAll('[data-a11y]').forEach((button) => {
-        button.classList.remove('active')
-        button.setAttribute('aria-pressed', 'false')
-      })
-    }
-
-    const preventAccessibilityFocusScroll = (event) => {
-      if (event.target.closest('[data-a11y]')) {
-        event.preventDefault()
-      }
-    }
-
-    accessibilityPanel?.addEventListener(
-      'mousedown',
-      preventAccessibilityFocusScroll
-    )
-
-    const handleAccessibility = (event) => {
-      const button = event.target.closest('[data-a11y]')
-      if (!button) return
-
-      event.preventDefault()
-      const currentScrollY = window.scrollY
-      const option = button.dataset.a11y
-
-      if (option === 'normal-text') {
-        document.documentElement.classList.remove(
-          'a11y-large-text',
-          'a11y-larger-text'
-        )
-
-        document.querySelectorAll(
-          '[data-a11y="large-text"], [data-a11y="normal-text"]'
-        ).forEach((item) => {
-          item.classList.remove('active')
-          item.setAttribute('aria-pressed', 'false')
-        })
-
-        return
-      }
-
-      if (option === 'large-text') {
-        const root = document.documentElement
-
-        if (root.classList.contains('a11y-large-text')) {
-          root.classList.remove('a11y-large-text')
-          root.classList.add('a11y-larger-text')
-        } else {
-          root.classList.remove('a11y-larger-text')
-          root.classList.add('a11y-large-text')
-        }
-
-        return
-      }
-
-      accessibilityPanel.classList.remove('open')
-      accessibilityToggle.setAttribute('aria-expanded', 'false')
-
-      const className = `a11y-${option}`
-      const enabled = document.documentElement.classList.toggle(className)
-
-      button.classList.toggle('active', enabled)
-      button.setAttribute('aria-pressed', String(enabled))
-
-      button.blur()
-
-      requestAnimationFrame(() => {
-        window.scrollTo(0, currentScrollY)
-      })
-    }
-
-    accessibilityPanel?.addEventListener(
-      'click',
-      handleAccessibility
-    )
-
-    accessibilityReset?.addEventListener(
-      'click',
-      resetAccessibility
-    )
-
-    END OF ACCESSIBILITY WIDGET
     */
 
     // MOBILE NAVIGATION
@@ -581,30 +387,6 @@ export default function App() {
     // CLEANUP
     return () => {
       themeToggle?.removeEventListener('click', toggleTheme)
-
-      /*
-      // ACCESSIBILITY EVENT LISTENERS - TEMPORARILY OFF
-
-      accessibilityPanel?.removeEventListener(
-        'mousedown',
-        preventAccessibilityFocusScroll
-      )
-
-      accessibilityToggle?.removeEventListener(
-        'click',
-        toggleAccessibility
-      )
-
-      accessibilityPanel?.removeEventListener(
-        'click',
-        handleAccessibility
-      )
-
-      accessibilityReset?.removeEventListener(
-        'click',
-        resetAccessibility
-      )
-      */
 
       menuToggle?.removeEventListener('click', toggleMenu)
 
