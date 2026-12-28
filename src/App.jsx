@@ -68,7 +68,7 @@ const pageMarkup = String.raw`
         <div class="social-links">
           <a class="social-icon" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i><span>GitHub</span><b>↗</b></a>
           <a class="social-icon" href="mailto:prabasha0118@gmail.com" aria-label="Gmail"><i class="fa-solid fa-envelope"></i><span>Gmail</span><b>↗</b></a>
-          <a class="social-icon" href="https://www.linkedin.com/in/your-linkedin-id/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i><span>LinkedIn</span><b>↗</b></a>
+          <a class="social-icon" href="https://www.linkedin.com/in/prabasha-rathnayake?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i><span>LinkedIn</span><b>↗</b></a>
         </div>
       </div>
 
