@@ -321,12 +321,11 @@ const pageMarkup = String.raw`
     </article>
 
   </div>
-
-  <div class="view-more-container">
-    <button class="button secondary view-more-btn" id="viewMoreProjects" type="button" aria-expanded="false">
-      View More Projects
-    </button>
-  </div>
+<div class="view-more-container" style="width: 100%; display: flex; justify-content: center; align-items: center;">
+  <button class="button secondary view-more-btn" id="viewMoreProjects" type="button" aria-expanded="false">
+    View More Projects
+  </button>
+</div>
 </section>
 
 
