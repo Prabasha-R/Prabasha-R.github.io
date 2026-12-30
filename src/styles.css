@@ -1910,18 +1910,19 @@ html.a11y-readable-font button {
 }
 
 .view-more-container {
+  grid-column: 1 / -1;
   display: flex;
   justify-content: center;
-  margin-top: 40px;
+  align-items: center;
+  width: 100%;
+  margin: 40px 0 0;
 }
 
 .view-more-btn {
-  cursor: pointer;
+  margin: 0 auto;
   min-width: 190px;
   justify-content: center;
-  transition: all 0.3s ease;
 }
-
 .view-more-btn:hover {
   transform: translateY(-3px);
 }
