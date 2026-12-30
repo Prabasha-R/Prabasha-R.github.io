@@ -195,12 +195,12 @@ const pageMarkup = String.raw`
 
 
     <section class="section container reveal" id="projects">
-      <div class="section-heading project-heading">
-        <div>
-          <p class="eyebrow">MY WORKS</p>
-          <h2>Things I've <span>built.</span></h2>
-        </div>
-      </div>
+  <div class="section-heading project-heading">
+    <div>
+      <p class="eyebrow">MY WORKS</p>
+      <h2>Things I've <span>built.</span></h2>
+    </div>
+  </div>
 
       <div class="projects-grid">
         <article class="project-card featured reveal-item">
