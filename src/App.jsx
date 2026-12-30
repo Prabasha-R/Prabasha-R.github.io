@@ -431,6 +431,26 @@ export default function App() {
       link.addEventListener('click', closeMenu)
     )
 
+
+    // VIEW MORE PROJECTS
+    const projectsGrid = document.getElementById('projectsGrid')
+    const viewMoreBtn = document.getElementById('viewMoreProjects')
+
+    const toggleProjects = () => {
+      const isExpanded = projectsGrid?.classList.toggle('show-all')
+
+      if (viewMoreBtn) {
+        viewMoreBtn.textContent = isExpanded
+          ? 'View Less'
+          : 'View More Projects'
+
+        viewMoreBtn.setAttribute('aria-expanded', String(!!isExpanded))
+      }
+    }
+
+    viewMoreBtn?.addEventListener('click', toggleProjects)
+
+
     // CURRENT YEAR
     const year = document.getElementById('year')
     if (year) year.textContent = new Date().getFullYear()
@@ -520,25 +540,27 @@ export default function App() {
     }
 
     // CLEANUP
-    return () => {
-      themeToggle?.removeEventListener('click', toggleTheme)
+return () => {
+  themeToggle?.removeEventListener('click', toggleTheme)
 
-      menuToggle?.removeEventListener('click', toggleMenu)
+  menuToggle?.removeEventListener('click', toggleMenu)
 
-      navLinks?.querySelectorAll('a').forEach((link) =>
-        link.removeEventListener('click', closeMenu)
-      )
+  navLinks?.querySelectorAll('a').forEach((link) =>
+    link.removeEventListener('click', closeMenu)
+  )
 
-      observer?.disconnect()
+  viewMoreBtn?.removeEventListener('click', toggleProjects)
 
-      profilePhoto?.removeEventListener('error', handlePhotoError)
-      profilePhoto?.removeEventListener('load', handlePhotoLoad)
+  observer?.disconnect()
 
-      navAvatar?.removeEventListener('error', handleAvatarError)
+  profilePhoto?.removeEventListener('error', handlePhotoError)
+  profilePhoto?.removeEventListener('load', handlePhotoLoad)
 
-      timeouts.forEach(window.clearTimeout)
-    }
-  }, [])
+  navAvatar?.removeEventListener('error', handleAvatarError)
 
-  return <div dangerouslySetInnerHTML={{ __html: pageMarkup }} />
+  timeouts.forEach(window.clearTimeout)
+}
+}, [])
+
+return <div dangerouslySetInnerHTML={{ __html: pageMarkup }} />
 }
