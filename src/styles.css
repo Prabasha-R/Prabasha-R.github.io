@@ -1899,30 +1899,71 @@ html.a11y-readable-font button {
 
 
 
-/* VIEW MORE PROJECTS */
 
-.extra-project {
+/* ========================================
+   VIEW MORE PROJECTS
+======================================== */
+
+/* Hide the additional projects initially */
+#projects .extra-project {
   display: none;
 }
 
-.projects-grid.show-all .extra-project {
+/* Show additional projects when expanded */
+#projects .projects-grid.show-all .extra-project {
   display: block;
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  animation: extraProjectReveal .5s ease both;
 }
 
-.view-more-container {
+/* Extra project animation */
+@keyframes extraProjectReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* View More button container */
+#projects .view-more-container {
   grid-column: 1 / -1;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100%;
   margin: 40px 0 0;
 }
 
-.view-more-btn {
-  margin: 0 auto;
-  min-width: 190px;
+/* View More button */
+#projects .view-more-btn {
+  display: inline-flex;
   justify-content: center;
+  align-items: center;
+  min-width: 190px;
+  cursor: pointer;
+  margin: 0 auto;
+  text-align: center;
 }
-.view-more-btn:hover {
+
+/* Hover effect */
+#projects .view-more-btn:hover {
   transform: translateY(-3px);
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+  #projects .view-more-container {
+    grid-column: 1;
+  }
+
+  #projects .projects-grid {
+    grid-template-columns: 1fr;
+  }
 }

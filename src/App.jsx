@@ -432,22 +432,31 @@ export default function App() {
 
 
     // VIEW MORE PROJECTS
-    const projectsGrid = document.getElementById('projectsGrid')
-    const viewMoreBtn = document.getElementById('viewMoreProjects')
+const projectsGrid = document.getElementById('projectsGrid')
+const viewMoreBtn = document.getElementById('viewMoreProjects')
 
-    const toggleProjects = () => {
-      const isExpanded = projectsGrid?.classList.toggle('show-all')
+const toggleProjects = () => {
+  if (!projectsGrid || !viewMoreBtn) return
 
-      if (viewMoreBtn) {
-        viewMoreBtn.textContent = isExpanded
-          ? 'View Less'
-          : 'View More Projects'
+  const isExpanded = projectsGrid.classList.toggle('show-all')
 
-        viewMoreBtn.setAttribute('aria-expanded', String(!!isExpanded))
-      }
-    }
+  if (isExpanded) {
+    // Reveal all additional project cards
+    const extraProjects = projectsGrid.querySelectorAll('.extra-project')
 
-    viewMoreBtn?.addEventListener('click', toggleProjects)
+    extraProjects.forEach((card) => {
+      card.classList.add('is-visible')
+    })
+
+    viewMoreBtn.textContent = 'View Less'
+    viewMoreBtn.setAttribute('aria-expanded', 'true')
+  } else {
+    viewMoreBtn.textContent = 'View More Projects'
+    viewMoreBtn.setAttribute('aria-expanded', 'false')
+  }
+}
+
+viewMoreBtn?.addEventListener('click', toggleProjects)
 
 
     // CURRENT YEAR
