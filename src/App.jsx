@@ -194,7 +194,7 @@ const pageMarkup = String.raw`
 </section>
 
 
-    <section class="section container reveal" id="projects">
+<section class="section container reveal" id="projects">
   <div class="section-heading project-heading">
     <div>
       <p class="eyebrow">MY WORKS</p>
@@ -202,60 +202,133 @@ const pageMarkup = String.raw`
     </div>
   </div>
 
-      <div class="projects-grid">
-        <article class="project-card featured reveal-item">
-          <div class="project-number">PROJECT / 01</div>
-          <div class="project-visual visual-gold"><span>Uni</span><b>Management</b><i>✦</i></div>
+  <div class="projects-grid" id="projectsGrid">
 
-          <div class="project-info">
-            <div>
-              <h3>University Management System</h3>
-              <p>Java Swing desktop application with a black-and-gold interface and SQLite database.</p>
-            </div>
-            <span class="project-arrow">↗</span>
-          </div>
-
-          <div class="tags"><span>Java</span><span>Java Swing</span><span>SQLite</span></div>
-          <a class="project-link" href="https://github.com/Prabasha-R/University-Management-System" target="_blank" rel="noreferrer">View on GitHub ↗</a>
-        </article>
-
-        <article class="project-card reveal-item">
-          <div class="project-number">PROJECT / 02</div>
-          <div class="project-visual visual-blue">
-            <span class="cross">✚</span>
-            <strong>MEDICARE</strong>
-            <small>HEALTHCARE MANAGEMENT</small>
-          </div>
-
-          <div class="project-info">
-            <div>
-              <h3>Medicare Management System</h3>
-              <p>A healthcare-focused software project. Add a short summary of its features and technologies.</p>
-            </div>
-            <span class="project-arrow">↗</span>
-          </div>
-
-          <div class="tags"><span>Java</span><span>Database</span></div>
-          <a class="project-link" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">View GitHub Profile ↗</a>
-        </article>
-
-        <article class="project-card reveal-item">
-          <div class="project-number">PROJECT / 03</div>
-          <div class="project-visual visual-light"><span>SHOP</span><b>EVERYTHING.</b><i>＋</i></div>
-
-          <div class="project-info">
-            <div>
-              <h3>MERN Shopping Website</h3>
-              <p>An all-in-one online shopping store concept with a premium black-and-white design.</p>
-            </div>
-            <span class="project-arrow">↗</span>
-          </div>
-
-          <div class="tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
-          <a class="project-link" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">View GitHub Profile ↗</a>
-        </article>
+    <!-- PROJECT 01 -->
+    <article class="project-card featured reveal-item">
+      <div class="project-number">PROJECT / 01</div>
+      <div class="project-visual visual-gold">
+        <span>Uni</span><b>Management</b><i>✦</i>
       </div>
-    </section>
+      <div class="project-info">
+        <div>
+          <h3>University Management System</h3>
+          <p>Java Swing desktop application with a black-and-gold interface and SQLite database.</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="tags">
+        <span>Java</span><span>Java Swing</span><span>SQLite</span>
+      </div>
+      <a class="project-link" href="https://github.com/Prabasha-R/University-Management-System" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+    </article>
+
+    <!-- PROJECT 02 -->
+    <article class="project-card reveal-item">
+      <div class="project-number">PROJECT / 02</div>
+      <div class="project-visual visual-blue">
+        <span class="cross">✚</span>
+        <strong>MEDICARE</strong>
+        <small>HEALTHCARE MANAGEMENT</small>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Medicare Management System</h3>
+          <p>A healthcare-focused software project designed to support healthcare management.</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="tags">
+        <span>Java</span><span>Database</span>
+      </div>
+      <a class="project-link" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">View GitHub Profile ↗</a>
+    </article>
+
+    <!-- PROJECT 03 -->
+    <article class="project-card reveal-item">
+      <div class="project-number">PROJECT / 03</div>
+      <div class="project-visual visual-light">
+        <span>SHOP</span><b>EVERYTHING.</b><i>＋</i>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>MERN Shopping Website</h3>
+          <p>An all-in-one online shopping store concept with a premium black-and-white design.</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="tags">
+        <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+      </div>
+      <a class="project-link" href="https://github.com/Prabasha-R" target="_blank" rel="noreferrer">View GitHub Profile ↗</a>
+    </article>
+
+    <!-- PROJECT 04 -->
+    <article class="project-card extra-project reveal-item">
+      <div class="project-number">PROJECT / 04</div>
+      <div class="project-visual visual-blue">
+        <span>Explore</span><b>LANKA</b><i>✦</i>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>ExploreLanka</h3>
+          <p>A responsive Sri Lanka travel discovery website featuring destination search, category filters, tour packages and booking enquiry demos.</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="tags">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+      </div>
+      <a class="project-link" href="https://github.com/Prabasha-R/ExploreLanka" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+    </article>
+
+    <!-- PROJECT 05 -->
+    <article class="project-card extra-project reveal-item">
+      <div class="project-number">PROJECT / 05</div>
+      <div class="project-visual visual-gold">
+        <span>CALC</span><b>01 + 02</b><i>＝</i>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Calculator</h3>
+          <p>A simple calculator application designed to perform basic arithmetic operations through an easy-to-use interface.</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="tags">
+        <span>Calculator</span><span>Application</span>
+      </div>
+      <a class="project-link" href="https://github.com/Prabasha-R/Calculator" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+    </article>
+
+    <!-- PROJECT 06 -->
+    <article class="project-card extra-project reveal-item">
+      <div class="project-number">PROJECT / 06</div>
+      <div class="project-visual visual-light">
+        <span>WORD</span><b>CRAFT</b><i>✦</i>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>WordCraft</h3>
+          <p>A simple word-building game where players arrange letters to create meaningful words.</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="tags">
+        <span>Word Game</span><span>Game</span>
+      </div>
+      <a class="project-link" href="https://github.com/Prabasha-R/WordCraft" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+    </article>
+
+  </div>
+
+  <div class="view-more-container">
+    <button class="button secondary view-more-btn" id="viewMoreProjects" type="button" aria-expanded="false">
+      View More Projects
+    </button>
+  </div>
+</section>
+
 
     <section class="contact-section reveal" id="contact">
       <div class="container contact-inner">
