@@ -258,8 +258,8 @@ body:before {
   }
 
   .hero {
-    min-height: auto;
-    padding-top: 105px;
+     min-height: auto;
+    padding-top: 135px;
     padding-bottom: 85px;
   }
 
